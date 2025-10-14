@@ -2,6 +2,6 @@
 #include <stdio.h>
 
 int main(void) {
-    puts("Hello");
+    puts("Hello, Git!");
     return 0;
 }
