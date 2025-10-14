@@ -2,6 +2,6 @@
 #include <stdio.h>
 
 int main(void) {
-    puts("Hello, Git!");
+    puts("Hello, Git feature branch!");
     return 0;
 }
