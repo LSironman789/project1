@@ -2,6 +2,6 @@
 #include <stdio.h>
 
 int main(void) {
-    puts("Hi");
+    puts("Hello");
     return 0;
 }
